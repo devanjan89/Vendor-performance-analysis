@@ -1,0 +1,21 @@
+2025-08-31 05:28:48,785 - INFO -- Ingesting begin_inventory.csv in db
+2025-08-31 05:28:50,830 - INFO -- Ingesting end_inventory.csv in db
+2025-08-31 05:28:58,532 - INFO -- Ingesting purchases.csv in db
+2025-08-31 05:29:44,446 - INFO -- Ingesting purchase_prices.csv in db
+2025-08-31 05:30:03,753 - INFO -- Ingesting sales.csv in db
+2025-08-31 05:36:03,108 - INFO -- Ingesting vendor_invoice.csv in db
+2025-08-31 05:36:03,375 - INFO -- Ingestion Complete
+2025-08-31 05:36:03,375 - INFO -- 
+Total Time Taken: 7.24738335609436 minutes
+2025-08-31 07:11:50,696 - ERROR -- No such comm target registered: jupyter.widget.control
+2025-08-31 07:11:50,702 - WARNING -- No such comm: ca47cc59-fd4b-418d-9713-2148681f7fb9
+2025-08-31 07:11:50,703 - DEBUG -- Current comms: []
+2025-08-31 08:50:24,477 - INFO -- Ingesting begin_inventory.csv in db
+2025-08-31 08:50:26,964 - INFO -- Ingesting end_inventory.csv in db
+2025-08-31 08:50:34,283 - INFO -- Ingesting purchases.csv in db
+2025-08-31 08:51:22,385 - INFO -- Ingesting purchase_prices.csv in db
+2025-08-31 08:51:42,246 - INFO -- Ingesting sales.csv in db
+2025-08-31 08:57:54,815 - INFO -- Ingesting vendor_invoice.csv in db
+2025-08-31 08:57:54,971 - INFO -- Ingestion Complete
+2025-08-31 08:57:54,972 - INFO -- 
+Total Time Taken: 7.513957250118255 minutes
